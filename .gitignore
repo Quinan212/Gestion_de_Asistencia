@@ -58,3 +58,6 @@ app.*.map.json
 /tmp_textos_a_feudo_56.py
 /tmp_textos_a_feudo_78.py
 /scripts/Normalize-SeriesEpisodes.ps1
+
+# Codex Archive
+/codex_archive/
